@@ -20,7 +20,15 @@ const { editUrl } = Astro.locals.starlightRoute;
 					</>
 				)
 			}
-			<a href="https://github.com/dec-land/fubball-wiki">GitHub</a>
+			<a href="https://discord.gg/2SWh9KD3HU" target="_blank" rel="noopener noreferrer">Discord</a>
+			<span aria-hidden="true">·</span>
+			<a href="https://bsky.app/profile/fubball.online" target="_blank" rel="noopener noreferrer">Bluesky</a>
+			<span aria-hidden="true">·</span>
+			<a href="https://x.com/fubballonline" target="_blank" rel="noopener noreferrer">X</a>
+			<span aria-hidden="true">·</span>
+			<a href="https://www.reddit.com/r/fubballonline" target="_blank" rel="noopener noreferrer">Reddit</a>
+			<span aria-hidden="true">·</span>
+			<a href="https://github.com/dec-land/fubball-wiki" target="_blank" rel="noopener noreferrer">GitHub</a>
 			<span aria-hidden="true">·</span>
 			<a href="/guides/contributing/">Contribute</a>
 		</span>
@@ -45,6 +53,7 @@ const { editUrl } = Astro.locals.starlightRoute;
 
 	.footer-links {
 		display: inline-flex;
+		flex-wrap: wrap;
 		gap: 0.5rem;
 		align-items: center;
 	}

@@ -44,6 +44,26 @@ export default defineConfig({
 			customCss: ["./src/styles/fubball.css"],
 			social: [
 				{
+					icon: "discord",
+					label: "Discord",
+					href: "https://discord.gg/2SWh9KD3HU",
+				},
+				{
+					icon: "blueSky",
+					label: "Bluesky",
+					href: "https://bsky.app/profile/fubball.online",
+				},
+				{
+					icon: "x.com",
+					label: "X",
+					href: "https://x.com/fubballonline",
+				},
+				{
+					icon: "reddit",
+					label: "Reddit",
+					href: "https://www.reddit.com/r/fubballonline",
+				},
+				{
 					icon: "github",
 					label: "GitHub",
 					href: "https://github.com/dec-land/fubball-wiki",
@@ -79,12 +99,14 @@ export default defineConfig({
 						{ label: "Big Dave's Briefing", slug: "guides/big-daves-briefing" },
 						{ label: "The Chalkboard", slug: "guides/chalkboard" },
 						{ label: "Achievements", slug: "guides/achievements" },
+						{ label: "Fan Page & Settings", slug: "guides/fan-page" },
 					],
 				},
 				{
 					label: "Community & Support",
 					items: [
 						{ label: "Discord", slug: "guides/discord" },
+						{ label: "Socials", slug: "guides/socials" },
 						{ label: "Supporting Fubball", slug: "guides/supporting-fubball" },
 						{ label: "How to Contribute", slug: "guides/contributing" },
 					],
