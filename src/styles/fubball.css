@@ -171,6 +171,16 @@ h6 {
 	align-items: center;
 }
 
+.hero .copy > * {
+	max-width: none;
+}
+
+@media (min-width: 50rem) {
+	.hero:not(:has(> img, > .hero-html)) {
+		grid-template-columns: 1fr;
+	}
+}
+
 @media (min-width: 36rem) {
 	.hero .actions {
 		flex-wrap: nowrap;
