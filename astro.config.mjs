@@ -1,5 +1,4 @@
 // @ts-check
-import { rename } from "node:fs/promises";
 import sitemap from "@astrojs/sitemap";
 import starlight from "@astrojs/starlight";
 import tailwindcss from "@tailwindcss/vite";
@@ -8,22 +7,23 @@ import remarkGfm from "remark-gfm";
 import rehypeClassifyLinks from "./src/lib/rehype-classify-links.mjs";
 import remarkInjectMdxComponents from "./src/lib/remark-inject-mdx-components.mjs";
 
-/** @returns {import('astro').AstroIntegration} */
-const renameSitemapIndex = () => ({
-	name: "rename-sitemap-index",
-	hooks: {
-		"astro:build:done": async ({ dir }) => {
-			const from = new URL("sitemap-index.xml", dir);
-			const to = new URL("sitemap.xml", dir);
-			try {
-				await rename(from, to);
-			} catch (err) {
-				if (/** @type {NodeJS.ErrnoException} */ (err).code !== "ENOENT") {
-					throw err;
-				}
-			}
-		},
-	},
+const siteUrl = "https://wiki.fubball.online";
+const ogImageUrl = `${siteUrl}/og-image.png`;
+const websiteJsonLd = JSON.stringify({
+	"@context": "https://schema.org",
+	"@type": "WebSite",
+	name: "Fubball Wiki",
+	url: siteUrl,
+	description:
+		"Community maintained wiki for Fubball guides, season schedule, club lore, and observed match mechanics.",
+	sameAs: [
+		"https://fubball.online",
+		"https://discord.gg/2SWh9KD3HU",
+		"https://bsky.app/profile/fubball.online",
+		"https://x.com/fubballonline",
+		"https://www.reddit.com/r/fubballonline",
+		"https://github.com/dec-land/fubball-wiki",
+	],
 });
 
 export default defineConfig({
@@ -41,6 +41,37 @@ export default defineConfig({
 			title: "Fubball Wiki",
 			description:
 				"Community maintained wiki for Fubball guides, season schedule, club lore, and observed match mechanics.",
+			head: [
+				{
+					tag: "meta",
+					attrs: { property: "og:image", content: ogImageUrl },
+				},
+				{
+					tag: "meta",
+					attrs: { property: "og:image:width", content: "1200" },
+				},
+				{
+					tag: "meta",
+					attrs: { property: "og:image:height", content: "630" },
+				},
+				{
+					tag: "meta",
+					attrs: {
+						property: "og:image:alt",
+						content:
+							"Fubball Wiki — Community maintained guides, lore, and match mechanics",
+					},
+				},
+				{
+					tag: "meta",
+					attrs: { name: "twitter:image", content: ogImageUrl },
+				},
+				{
+					tag: "script",
+					attrs: { type: "application/ld+json" },
+					content: websiteJsonLd,
+				},
+			],
 			customCss: ["./src/styles/fubball.css"],
 			social: [
 				{
@@ -114,6 +145,5 @@ export default defineConfig({
 			],
 		}),
 		sitemap(),
-		renameSitemapIndex(),
 	],
 });
