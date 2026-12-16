@@ -64,6 +64,32 @@ h6 {
 	letter-spacing: -0.02em;
 }
 
+.sl-markdown-content ul:not(:where(.not-content *)) {
+	list-style-type: disc;
+	padding-left: 1.5rem;
+}
+
+.sl-markdown-content ul ul:not(:where(.not-content *)) {
+	list-style-type: circle;
+}
+
+.sl-markdown-content ol:not(:where(.not-content *)) {
+	list-style-type: decimal;
+	padding-left: 1.5rem;
+}
+
+.sl-markdown-content :is(ul, ol):not(:where(.not-content *)) > li + li {
+	margin-top: 0.5rem;
+}
+
+.sl-markdown-content :is(ul, ol) :is(ul, ol):not(:where(.not-content *)) {
+	margin-top: 0.5rem;
+}
+
+.sl-markdown-content li:not(:where(.not-content *))::marker {
+	color: var(--fubball-muted);
+}
+
 .sl-markdown-content
 	a:not(:where(.not-content *, .sl-anchor-link, .sl-link-card a)) {
 	color: var(--fubball-accent-terrace);
