@@ -128,6 +128,10 @@ export default defineConfig({
 						{ label: "The Bar", slug: "guides/the-bar" },
 						{ label: "The Back Room", slug: "guides/back-room" },
 						{ label: "The A.G.M.", slug: "guides/the-agm" },
+						{
+							label: "The Ledger and the Strange Bits",
+							slug: "guides/the-ledger",
+						},
 						{ label: "Big Dave's Briefing", slug: "guides/big-daves-briefing" },
 						{ label: "The Chalkboard", slug: "guides/chalkboard" },
 						{ label: "Achievements", slug: "guides/achievements" },

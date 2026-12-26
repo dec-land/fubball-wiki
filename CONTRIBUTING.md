@@ -51,7 +51,7 @@ Use standard Markdown links. The wiki styles them automatically based on the URL
 
 ## What gets reviewed for
 
-- **No spoilers:** Document what has been observed in the league. Do not reveal locked features or hidden mechanics ahead of time.
+- **If you saw it happen, write it down:** Anything you have seen in the league is fair game, including hidden triggers and what an item turned out to do. Say when you saw it, and mark guesses as theories. Leave out anything that has not happened in the league yet, such as details from the game's code or from staff.
 - **Terminology:** Always use **fubball** (never football or soccer), **Pints**, **bets** (never wagers), and British English (_pitch_, _fixtures_, _referee_, _dressing room_).
 - **Accuracy:** Link to a match or note the season/day where helpful.
 - **On topic:** No promotional or off topic content.
