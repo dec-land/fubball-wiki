@@ -117,6 +117,10 @@ export default defineConfig({
 						{ label: "Choosing a Club", slug: "guides/choosing-a-team" },
 						{ label: "Weekly Season Cycle", slug: "guides/season-cycle" },
 						{ label: "Schedule", slug: "guides/schedule" },
+						{
+							label: "Following Your Club",
+							slug: "guides/following-your-club",
+						},
 						{ label: "Playoffs", slug: "guides/playoffs" },
 					],
 				},
